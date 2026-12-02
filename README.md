@@ -38,6 +38,14 @@ Nossa proposta é simplificar a operação de atendimento, sem perder a qualidad
 
 A disponibilidade dos recursos pode variar conforme o plano e a fase de lançamento de cada integração.
 
+## Soluções de atendimento
+
+Conheça como a Quarkium pode ajudar empresas a organizar e desenvolver sua operação de atendimento:
+
+- [Atendimento pelo WhatsApp para empresas](https://quarkium.app/solucoes/atendimento-whatsapp) — organize conversas, equipes e histórico de clientes.
+- [Automação de atendimento ao cliente](https://quarkium.app/solucoes/automacao-de-atendimento) — conheça fluxos de atendimento e encaminhamento para a equipe humana.
+- [Inteligência artificial para atendimento empresarial](https://quarkium.app/solucoes/ia-para-atendimento) — saiba como a Quark AI pode apoiar as conversas e automações.
+
 ## Documentação oficial
 
 O portal [docs.quarkium.app](https://docs.quarkium.app) é a referência pública da Quarkium para informações sobre a plataforma, integrações, API, termos de uso e privacidade.
