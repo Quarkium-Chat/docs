@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://quarkium.app">
-    <img src="assets/logo%20completa.png" width="280" alt="Quarkium" />
+    <img src="assets/logo%20sem%20fundo.png" width="280" alt="Quarkium" />
   </a>
 
   <h1>Quarkium</h1>
